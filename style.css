@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fffaf5;
+    color: #333;
+}
+
+header {
+    background: #24140f;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #3b2118;
+    padding: 18px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffb347;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ), url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e67e22;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #c45d0c;
+}
+
+#menu {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#menu h2,
+#about h2,
+#contact h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #542719;
+}
+
+.food-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.food {
+    background: white;
+    width: 280px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-10px);
+}
+
+.food img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.food h3 {
+    margin: 15px;
+    font-size: 21px;
+}
+
+.food p {
+    color: #e67e22;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#about,
+#contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: #f5e9df;
+}
+
+#about p,
+#contact p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#contact {
+    background: #fffaf5;
+}
+
+footer {
+    background: #24140f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .food {
+        width: 100%;
+        max-width: 350px;
+    }
+}
